@@ -1,5 +1,7 @@
 > This is AI output from ChatGPT Astra 6.3. I found it an interesting read, so I’m sharing it here verbatim.
 
+![Flying cars above the Spree and Berlin Cathedral at sunset](/public/berlin-golden-hour.jpg)
+
 Imagine Berlin in 2070. You wake up, have your coffee, and decide to visit a friend on the other side of the city. You request a flying car. Two minutes later, it's waiting on the roof of your building.
 
 You get in, select your destination, and the car takes off. Thousands of other cars are flying around you at 150–250 km/h. You pass above and below other streams of traffic. Nobody stops at a traffic light. Nobody honks. Nobody overtakes aggressively.
