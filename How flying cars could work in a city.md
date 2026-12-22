@@ -179,17 +179,17 @@ Another vehicle can occupy exactly the same physical space as yours, provided it
 
 Mathematically, each aircraft has a planned trajectory:
 
-\[
+$$
 p_i(t)=(x_i(t),y_i(t),z_i(t))
-\]
+$$
 
 And the system maintains a separation constraint:
 
-\[
+$$
 \|p_i(t)-p_j(t)\|\geq d_{ij}(t)
-\]
+$$
 
-Where \(d_{ij}\) accounts for speed, positioning uncertainty, wake turbulence, maneuverability, weather and other safety margins.
+Where $d_{ij}$ accounts for speed, positioning uncertainty, wake turbulence, maneuverability, weather and other safety margins.
 
 In practice, these would be three-dimensional protective volumes rather than simple spheres.
 
@@ -418,21 +418,21 @@ Imagine an express corridor:
 
 One lane supports:
 
-\[
+$$
 \frac{3600}{3}=1200\text{ vehicles/hour}
-\]
+$$
 
 Ten lanes:
 
-\[
+$$
 12,000\text{ vehicles/hour}
-\]
+$$
 
 Five layers:
 
-\[
+$$
 \boxed{60,000\text{ vehicles/hour}}
-\]
+$$
 
 At an average occupancy of two passengers, that's 120,000 passengers per hour across that corridor.
 
@@ -444,9 +444,9 @@ Suppose a landing pad can accommodate one aircraft movement every 30 seconds.
 
 That's only:
 
-\[
+$$
 120\text{ movements/hour}
-\]
+$$
 
 Handling 60,000 arrivals per hour would require 500 continuously operating arrival pads, before accounting for departures and downtime.
 
@@ -545,20 +545,20 @@ A neighborhood that has already reached its hourly noise budget becomes more exp
 
 The route optimization function might look something like:
 
-\[
+$$
 C =
 \alpha T+
 \beta E+
 \gamma N+
 \delta D
-\]
+$$
 
 Where:
 
-- \(T\): travel time.
-- \(E\): energy consumption.
-- \(N\): noise exposure.
-- \(D\): congestion.
+- $T$: travel time.
+- $E$: energy consumption.
+- $N$: noise exposure.
+- $D$: congestion.
 
 Safety remains a hard constraint, not something the algorithm can trade away for a shorter journey.
 
@@ -622,9 +622,9 @@ Suppose Berlin eventually operates one million flying-car journeys every day.
 
 Even if each journey has a 99.9999% probability of avoiding a catastrophic accident, that's still:
 
-\[
+$$
 1,000,000\times10^{-6}=1
-\]
+$$
 
 **One catastrophic accident per day.**
 
@@ -632,10 +632,10 @@ Completely unacceptable.
 
 If the city's target were fewer than one expected catastrophic accident every ten years, the probability per journey would need to be below approximately:
 
-\[
+$$
 \frac{1}{10^6\times365\times10}
 \approx 2.74\times10^{-10}
-\]
+$$
 
 That's roughly one in 3.65 billion journeys.
 
