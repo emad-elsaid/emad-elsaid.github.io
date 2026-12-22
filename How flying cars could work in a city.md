@@ -10,7 +10,7 @@ Twelve minutes later, you land.
 
 Let's design that civilization.
 
-# 1. Humans don't drive
+# Humans don't drive
 
 The first decision humanity made was to prohibit manual driving in urban airspace.
 
@@ -29,7 +29,7 @@ You can request an emergency landing, but you cannot grab a steering wheel and t
 
 Flying cars are essentially autonomous aircraft with the user experience of an elevator.
 
-# 2. The sky has invisible roads
+# The sky has invisible roads
 
 Although vehicles can theoretically fly anywhere, allowing them to do so would make traffic unnecessarily complicated.
 
@@ -78,7 +78,7 @@ The roads are entirely virtual. Their geometry is stored in digital maps and can
 
 During the morning rush hour, more corridors can be allocated toward the city center. In the evening, the allocation reverses after those corridors are cleared.
 
-# 3. Intersections disappear
+# Intersections disappear
 
 Consider a traditional intersection.
 
@@ -133,7 +133,7 @@ No sharp turns. No stopping. No waiting at intersections.
 
 The remaining problem is coordinating merges.
 
-# 4. You reserve your journey through space and time
+# You reserve your journey through space and time
 
 This is where things become interesting from a computer science perspective.
 
@@ -195,7 +195,7 @@ In practice, these would be three-dimensional protective volumes rather than sim
 
 The entire city's traffic becomes a massive **multi-agent pathfinding and scheduling problem**.
 
-# 5. Traffic jams happen before takeoff
+# Traffic jams happen before takeoff
 
 This is perhaps the most important feature.
 
@@ -224,7 +224,7 @@ The system moves congestion from physical space into a digital queue.
 
 It's essentially **backpressure applied to transportation**.
 
-# 6. The traffic management system is distributed
+# The traffic management system is distributed
 
 A single computer controlling every flying car would be a terrifying single point of failure.
 
@@ -291,7 +291,7 @@ Even if every external computer disappears, the vehicle must remain capable of a
 
 **The network optimizes traffic. The aircraft is ultimately responsible for its own immediate safety.**
 
-# 7. What happens when something goes wrong?
+# What happens when something goes wrong?
 
 This is the actual engineering challenge.
 
@@ -371,7 +371,7 @@ The hardest situation remains a catastrophic failure at low altitude, where neit
 
 That is why takeoff and landing areas are carefully controlled, and why preventing common-mode failures is more important than simply adding more motors.
 
-# 8. Cities are redesigned around landing infrastructure
+# Cities are redesigned around landing infrastructure
 
 You wouldn't see cars landing randomly on sidewalks.
 
@@ -404,7 +404,7 @@ The city also regulates routes over crowded public spaces, schools and other hig
 
 Interestingly, **the biggest bottleneck may become landing pads rather than airspace.**
 
-# 9. How many flying cars could the sky accommodate?
+# How many flying cars could the sky accommodate?
 
 Let's do some rough mathematics.
 
@@ -452,7 +452,7 @@ Handling 60,000 arrivals per hour would require 500 continuously operating arriv
 
 This is why the city's architecture matters so much.
 
-# 10. Weather becomes part of the road network
+# Weather becomes part of the road network
 
 Unlike asphalt roads, aerial roads can become temporarily unusable.
 
@@ -488,7 +488,7 @@ If weather deteriorates beyond certified limits, operations stop.
 
 Ground transportation remains essential.
 
-# 11. What would flying cars actually look like?
+# What would flying cars actually look like?
 
 Probably nothing like regular cars.
 
@@ -522,7 +522,7 @@ They take off like helicopters and cruise like airplanes.
 
 This distinction is important because hovering is extremely energy-intensive. Wings allow aircraft to support their weight much more efficiently during forward movement.
 
-# 12. The noise problem
+# The noise problem
 
 Even if we solve every traffic and safety problem, nobody wants to live underneath 10,000 helicopters.
 
@@ -564,7 +564,7 @@ Safety remains a hard constraint, not something the algorithm can trade away for
 
 Some densely populated areas might prohibit routine flights altogether.
 
-# 13. What happens to ownership?
+# What happens to ownership?
 
 I suspect most people wouldn't own flying cars.
 
@@ -585,7 +585,7 @@ You subscribe to transportation much like you subscribe to mobile internet.
 
 Private ownership might still exist, but private aircraft must participate in exactly the same traffic management system.
 
-# 14. What happens to the city itself?
+# What happens to the city itself?
 
 This is the part I find most fascinating.
 
@@ -616,7 +616,7 @@ Trains and metros would still carry the majority of passengers along dense route
 
 Flying cars would excel at journeys where destinations are scattered or ground routes are indirect.
 
-# 15. The really difficult problem: statistical safety
+# The really difficult problem: statistical safety
 
 Suppose Berlin eventually operates one million flying-car journeys every day.
 
@@ -656,7 +656,7 @@ The intelligence responsible for optimizing the journey might be extremely sophi
 
 ---
 
-# 16. What already exists today?
+# What already exists today?
 
 Almost every individual component of this vision already exists in some form.
 
